@@ -1,3 +1,4 @@
 # Puzzle inputs and samples are copyrighted, AoC asks not to share them
 tests/
+test/
 __pycache__/
